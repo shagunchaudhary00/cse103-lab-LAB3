@@ -1,0 +1,21 @@
+========================================
+SYSTEM INFORMATION REPORT
+Name: Shagun Chaudhary | Roll No: YOUR_ROLL_NO
+Date: Mon Nov 30 18:43:26 IST 2026
+========================================
+
+--- CPU Model & Number of Cores ---
+Model name: 11th Gen Intel(R) Core(TM) i5-1145G7 @ 2.60GHz
+CPU(s):     8
+
+--- Total & Used Memory ---
+Total Memory: 15.73 Gi | Used Memory: 8.16 Gi
+
+--- Top 3 Processes by CPU Usage ---
+     1276    1266    1266      21340  pty0      197609 18:43:26 /usr/bin/bash
+     1275    1266    1266       6768  pty0      197609 18:43:26 /usr/bin/ps
+     1266     971    1266      25072  pty0      197609 18:43:26 /usr/bin/bash
+
+========================================
+Report generated successfully
+========================================

@@ -1,0 +1,63 @@
+=== ls -la ~ ===
+total 15903
+drwxr-xr-x 1 Dell 197121        0 Nov 30 18:26 ./
+drwxr-xr-x 1 Dell 197121        0 Oct 18 19:14 ../
+drwxr-xr-x 1 Dell 197121        0 Nov 25 00:51 .arduinoIDE/
+-rw-r--r-- 1 Dell 197121     2010 Nov 21 18:14 .bash_history
+drwxr-xr-x 1 Dell 197121        0 Nov 30 12:06 .copilot/
+-rw-r--r-- 1 Dell 197121      171 Nov 13 15:26 .gitconfig
+-rw-r--r-- 1 Dell 197121       26 Nov 21 17:04 .lesshst
+drwxr-xr-x 1 Dell 197121        0 Oct 21 21:42 .local/
+-rw-r--r-- 1 Dell 197121     2360 Oct 29 13:30 .python_history
+drwxr-xr-x 1 Dell 197121        0 Oct 26 12:20 .vscode/
+drwxr-xr-x 1 Dell 197121        0 Oct 18 23:11 .vscode-shared/
+drwxr-xr-x 1 Dell 197121        0 Oct 18 18:53 AppData/
+lrwxrwxrwx 1 Dell 197121       29 Oct 18 18:53 Application Data -> /c/Users/Dell/AppData/Roaming/
+drwxr-xr-x 1 Dell 197121        0 Oct 18 18:54 Contacts/
+lrwxrwxrwx 1 Dell 197121       57 Oct 18 18:53 Cookies -> /c/Users/Dell/AppData/Local/Microsoft/Windows/INetCookies/
+drwxr-xr-x 1 Dell 197121        0 Oct 31 15:51 Documents/
+drwxr-xr-x 1 Dell 197121        0 Nov 29 00:31 Downloads/
+drwxr-xr-x 1 Dell 197121        0 Oct 18 18:54 Favorites/
+drwxr-xr-x 1 Dell 197121        0 Nov 30 17:38 IntelGraphicsProfiles/
+drwxr-xr-x 1 Dell 197121        0 Oct 18 18:54 Links/
+lrwxrwxrwx 1 Dell 197121       27 Oct 18 18:53 Local Settings -> /c/Users/Dell/AppData/Local/
+drwxr-xr-x 1 Dell 197121        0 Oct 18 18:54 Music/
+lrwxrwxrwx 1 Dell 197121       23 Oct 18 18:53 My Documents -> /c/Users/Dell/Documents/
+-rw-r--r-- 1 Dell 197121 10223616 Nov 30 17:06 NTUSER.DAT
+-rw-r--r-- 1 Dell 197121    65536 Oct 18 18:54 NTUSER.DAT{2ad838bc-efea-11ee-a54d-000d3a94eaa1}.TM.blf
+-rw-r--r-- 1 Dell 197121   524288 Oct 18 18:53 NTUSER.DAT{2ad838bc-efea-11ee-a54d-000d3a94eaa1}.TMContainer00000000000000000001.regtrans-ms
+-rw-r--r-- 1 Dell 197121   524288 Oct 18 18:53 NTUSER.DAT{2ad838bc-efea-11ee-a54d-000d3a94eaa1}.TMContainer00000000000000000002.regtrans-ms
+lrwxrwxrwx 1 Dell 197121       65 Oct 18 18:53 NetHood -> /c/Users/Dell/AppData/Roaming/Microsoft/Windows/Network Shortcuts/
+drwxr-xr-x 1 Dell 197121        0 Nov 30 17:39 OneDrive/
+lrwxrwxrwx 1 Dell 197121       65 Oct 18 18:53 PrintHood -> /c/Users/Dell/AppData/Roaming/Microsoft/Windows/Printer Shortcuts/
+lrwxrwxrwx 1 Dell 197121       54 Oct 18 18:53 Recent -> /c/Users/Dell/AppData/Roaming/Microsoft/Windows/Recent/
+drwxr-xr-x 1 Dell 197121        0 Oct 18 18:54 Saved Games/
+drwxr-xr-x 1 Dell 197121        0 Oct 17 21:02 Searches/
+lrwxrwxrwx 1 Dell 197121       54 Oct 18 18:53 SendTo -> /c/Users/Dell/AppData/Roaming/Microsoft/Windows/SendTo/
+lrwxrwxrwx 1 Dell 197121       58 Oct 18 18:53 Start Menu -> /c/Users/Dell/AppData/Roaming/Microsoft/Windows/Start Menu/
+lrwxrwxrwx 1 Dell 197121       57 Oct 18 18:53 Templates -> /c/Users/Dell/AppData/Roaming/Microsoft/Windows/Templates/
+drwxr-xr-x 1 Dell 197121        0 Oct 23 21:36 Videos/
+drwxr-xr-x 1 Dell 197121        0 Nov 30 18:29 cse103-lab-LAB3/
+drwxr-xr-x 1 Dell 197121        0 Nov 13 15:34 cse103_lab/
+-rw-r--r-- 1 Dell 197121  2285568 Oct 18 18:53 ntuser.dat.LOG1
+-rw-r--r-- 1 Dell 197121  2572288 Oct 18 18:53 ntuser.dat.LOG2
+-rw-r--r-- 1 Dell 197121       20 Oct 18 18:53 ntuser.ini
+
+=== ps aux | head -10 ===
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+     1041     971    1041       9148  pty0      197609 18:33:54 /usr/bin/ps
+      971     970     971      21920  pty0      197609 18:27:52 /usr/bin/bash
+      970       1     970      13072  ?         197609 18:27:52 /usr/bin/mintty
+     1042     971    1041      23240  pty0      197609 18:33:54 /usr/bin/head
+
+=== df -h ===
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git   97G   68G   30G  70% /
+D:                    141G  7.8G  134G   6% /d
+
+=== free -h ===
+MemTotal:       16497028 kB
+MemFree:         7676124 kB
+HighTotal:             0 kB
+HighFree:              0 kB
+LowTotal:       16497028 kB
